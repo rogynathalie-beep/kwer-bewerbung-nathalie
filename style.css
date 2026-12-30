@@ -1,0 +1,405 @@
+
+/* GRUNDEINSTELLUNGEN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #181818;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.7;
+}
+
+
+/* NAVIGATION */
+
+header {
+    width: 100%;
+    border-bottom: 1px solid #333333;
+}
+
+.navigation {
+    min-height: 80px;
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #aaaaaa;
+    text-decoration: none;
+    font-size: 12px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+}
+
+
+/* STARTSEITE */
+
+.hero {
+    min-height: 600px;
+    padding: 100px 10%;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: center;
+    gap: 50px;
+    border-bottom: 1px solid #333333;
+}
+
+.small-heading {
+    color: #888888;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 75px);
+    line-height: 1.15;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.hero-text {
+    color: #aaaaaa;
+    font-size: 15px;
+    margin-bottom: 35px;
+    max-width: 500px;
+}
+
+.main-button {
+    display: inline-block;
+    padding: 13px 25px;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background-color: #ffffff;
+    color: #181818;
+}
+
+.hero-side {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-left: 1px solid #444444;
+    padding-left: 30px;
+}
+
+.hero-side span {
+    color: #888888;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+
+/* ALLGEMEINE SEKTIONEN */
+
+.section {
+    padding: 100px 10%;
+    border-bottom: 1px solid #333333;
+}
+
+.section h2 {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.section-text {
+    color: #aaaaaa;
+    max-width: 750px;
+    font-size: 14px;
+    line-height: 2;
+}
+
+
+/* INTERESSEN - CSS GRID */
+
+.interests {
+    padding: 100px 10%;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 45px;
+}
+
+.interest-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    min-height: 250px;
+    padding: 35px;
+
+    background-color: #222222;
+    border: 1px solid #383838;
+
+    color: #ffffff;
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.interest-card:hover {
+    background-color: #2b2b2b;
+    border-color: #888888;
+    transform: translateY(-5px);
+}
+
+.interest-card span {
+    color: #777777;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.interest-card h3 {
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.interest-card p {
+    color: #aaaaaa;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.card-bottom {
+    color: #888888;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: auto;
+    padding-top: 25px;
+}
+
+.interest-card:hover .card-bottom {
+    color: #ffffff;
+}
+
+
+/* LETZTE INTERESSENSKARTE */
+
+.interest-card:last-child {
+    grid-column: span 2;
+    min-height: 220px;
+}
+
+
+/* WARUM KWER */
+
+.why-section {
+    background-color: #202020;
+}
+
+
+/* UNTERLAGEN */
+
+.document-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 45px;
+}
+
+.document-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 230px;
+    padding: 30px;
+
+    background-color: #222222;
+    border: 1px solid #383838;
+
+    color: #ffffff;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.document-card:hover {
+    background-color: #2b2b2b;
+    border-color: #888888;
+    transform: translateY(-5px);
+}
+
+.document-card span {
+    color: #777777;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.document-card h3 {
+    font-size: 19px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.document-card p {
+    color: #aaaaaa;
+    font-size: 12px;
+}
+
+.document-card div {
+    color: #ffffff;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: auto;
+    padding-top: 25px;
+}
+
+
+/* FOOTER */
+
+footer {
+    padding: 40px 10%;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: #777777;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+
+/* UNTERSEITEN */
+
+.interest-page {
+    padding: 100px 10%;
+}
+
+.back-link {
+    display: inline-block;
+    color: #aaaaaa;
+    text-decoration: none;
+    font-size: 12px;
+    margin-bottom: 50px;
+}
+
+.back-link:hover {
+    color: #ffffff;
+}
+
+.interest-page h1 {
+    font-size: clamp(35px, 5vw, 60px);
+    margin-bottom: 25px;
+}
+
+.interest-page p {
+    max-width: 700px;
+    color: #aaaaaa;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.photo-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-item p {
+    padding-top: 12px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+    .navigation {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 80px 8%;
+    }
+
+    .hero-side {
+        margin-top: 20px;
+    }
+
+    .section {
+        padding: 75px 8%;
+    }
+
+    .grid-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .interest-card {
+        min-height: 210px;
+        padding: 25px;
+    }
+
+    .interest-card h3 {
+        font-size: 23px;
+    }
+
+    .interest-card:last-child {
+        grid-column: span 1;
+    }
+
+    .document-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-grid {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,152 @@
+@font-face {
+    font-family: "Poppins Gallery";
+    src: url("fonts/poppins-latin-600-normal.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+}
+
+.gallery, .gallery-empty {
+    margin-top: 40px;
+}
+
+.gallery :is(.gallery-name, figcaption) {
+    font-family: "Poppins Gallery", "Poppins", sans-serif;
+    font-size: clamp(1.5rem, 3vw, 2.45rem);
+    font-weight: 600;
+    line-height: 1.15;
+}
+
+.gallery-panels {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.gallery-panel {
+    min-width: 0;
+}
+
+.gallery-panel img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.gallery-panel figcaption {
+    padding-block: 10px;
+}
+
+.gallery.is-interactive .gallery-panels {
+    display: flex;
+    height: clamp(310px, 42vw, 570px);
+}
+
+.gallery.is-interactive .gallery-panel {
+    flex: 1 1 0%;
+    transition: flex-grow .45s cubic-bezier(.22, 1, .36, 1);
+}
+
+.gallery.is-interactive .gallery-panel.is-active {
+    flex-grow: 5;
+}
+
+.gallery.is-interactive figcaption {
+    display: none;
+}
+
+.gallery-button {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: #222;
+    color: #fff;
+    text-align: left;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.gallery-button:focus-visible {
+    z-index: 1;
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
+.gallery-button img {
+    height: 100%;
+    aspect-ratio: auto;
+}
+
+.gallery-button::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, #000e, transparent 56%);
+}
+
+.gallery-label {
+    position: absolute;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    inset-inline: clamp(8px, 1.5vw, 24px);
+    bottom: clamp(12px, 2vw, 28px);
+}
+
+.gallery-number {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 29px;
+    height: 29px;
+    border: 1px solid #fff9;
+    border-radius: 50%;
+    background: #181818;
+    font: 600 .7rem/1 "Poppins Gallery", "Poppins", sans-serif;
+}
+
+.gallery-panel.is-active .gallery-number {
+    border-color: #fff;
+    background: #fff;
+    color: #181818;
+}
+
+.gallery-panel:not(.is-active) .gallery-name {
+    display: none;
+}
+
+@media (max-width: 700px) {
+    .gallery-panels {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery.is-interactive .gallery-panels {
+        flex-direction: column;
+        height: clamp(490px, 125vw, 675px);
+    }
+
+    .gallery.is-interactive .gallery-panel {
+        min-height: 52px;
+    }
+
+    .gallery-label {
+        inset-inline: 13px;
+    }
+
+    .gallery-panel:not(.is-active) .gallery-name {
+        display: inline;
+        font-size: 1rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .gallery.is-interactive .gallery-panel {
+        transition: none;
+    }
+}

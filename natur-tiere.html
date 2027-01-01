@@ -5,13 +5,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Natur & Tiere | Nathalie</title>
-    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gallery.css">
+    <script src="gallery.js" defer></script>
 </head>
 <body>
 
 <section class="interest-page">
 
-    <a href="../index.html" class="back-link">← Zurück zur Startseite</a>
+    <a href="index.html" class="back-link">← Zurück zur Startseite</a>
 
     <p class="small-heading">MEINE INTERESSEN / 05</p>
 
@@ -37,17 +39,27 @@
         bietet für mich viele kreative Möglichkeiten.
     </p>
 
-    <div class="photo-grid">
-        <div class="photo-item">
-            <img src="../bilder/natur1.jpg" alt="Natur">
-            <p>Landschaften und Natur</p>
-        </div>
-
-        <div class="photo-item">
-            <img src="../bilder/tiere1.jpg" alt="Tiere">
-            <p>Meine Begeisterung für Tiere</p>
-        </div>
-    </div>
+    <section class="gallery" aria-labelledby="gallery-title">
+            <h2 id="gallery-title">Naturgalerie</h2>
+            <div class="gallery-panels">
+                <figure class="gallery-panel">
+                    <img src="bilder/web/natur-1.webp" alt="Grünes Bergdorf unter einem steilen Gipfel mit tiefen Wolken" decoding="async">
+                    <figcaption>Wolkengipfel</figcaption>
+                </figure>
+                <figure class="gallery-panel">
+                    <img src="bilder/web/natur-2.webp" alt="Delfin an der Wasseroberfläche im blauen Meer" decoding="async">
+                    <figcaption>Delfin im Meer</figcaption>
+                </figure>
+                <figure class="gallery-panel">
+                    <img src="bilder/web/natur-3.webp" alt="Schwarz-weißer Hund liegt vor Nadelbäumen auf einer sonnigen Wiese" decoding="async">
+                    <figcaption>Wiesenpause</figcaption>
+                </figure>
+                <figure class="gallery-panel">
+                    <img src="bilder/web/natur-4.webp" alt="Die Sonne geht zwischen zwei dunklen Bäumen hinter den Bergen unter" decoding="async">
+                    <figcaption>Abendglut</figcaption>
+                </figure>
+            </div>
+        </section>
 
 </section>
 

@@ -5,13 +5,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fotografie | Nathalie</title>
-    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gallery.css">
+    <script src="gallery.js" defer></script>
 </head>
 <body>
 
 <section class="interest-page">
 
-    <a href="../index.html" class="back-link">← Zurück zur Startseite</a>
+    <a href="index.html" class="back-link">← Zurück zur Startseite</a>
 
     <p class="small-heading">MEINE INTERESSEN / 02</p>
 
@@ -36,17 +38,27 @@
         entstehen kann.
     </p>
 
-    <div class="photo-grid">
-        <div class="photo-item">
-            <img src="../bilder/fotografie1.jpg" alt="Fotografie">
-            <p>Besondere Perspektiven</p>
-        </div>
-
-        <div class="photo-item">
-            <img src="../bilder/fotografie2.jpg" alt="Fotografie">
-            <p>Licht und Landschaften</p>
-        </div>
-    </div>
+    <section class="gallery" aria-labelledby="gallery-title">
+            <h2 id="gallery-title">Fotogalerie</h2>
+            <div class="gallery-panels">
+                <figure class="gallery-panel">
+                    <img src="bilder/web/fotografie-1.webp" alt="Orangefarbene Wolken über dunklen Baumspitzen" decoding="async">
+                    <figcaption>Abendrot</figcaption>
+                </figure>
+                <figure class="gallery-panel">
+                    <img src="bilder/web/fotografie-2.webp" alt="Ein schwarz-weißer Hund vor einer Holzhütte mit Bergen im Hintergrund" decoding="async">
+                    <figcaption>Almpause</figcaption>
+                </figure>
+                <figure class="gallery-panel">
+                    <img src="bilder/web/fotografie-3.webp" alt="Blick von einem Tisch mit Blumen auf das Tal im Abendlicht" decoding="async">
+                    <figcaption>Talblick</figcaption>
+                </figure>
+                <figure class="gallery-panel">
+                    <img src="bilder/web/fotografie-4.webp" alt="Ein schwarz-weißer Hund blickt vor hellem Hintergrund nach oben" decoding="async">
+                    <figcaption>Hundeporträt</figcaption>
+                </figure>
+            </div>
+        </section>
 
 </section>
 

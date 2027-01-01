@@ -5,13 +5,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bildbearbeitung | Nathalie</title>
-    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gallery.css">
+    <script src="gallery.js" defer></script>
 </head>
 <body>
 
 <section class="interest-page">
 
-    <a href="../index.html" class="back-link">← Zurück zur Startseite</a>
+    <a href="index.html" class="back-link">← Zurück zur Startseite</a>
 
     <p class="small-heading">MEINE INTERESSEN / 03</p>
 
@@ -38,17 +40,23 @@
         und neue Techniken kennenlernen.
     </p>
 
-    <div class="photo-grid">
-        <div class="photo-item">
-            <img src="../bilder/bildbearbeitung1.jpg" alt="Bildbearbeitung">
-            <p>Farben und Bildwirkung</p>
-        </div>
-
-        <div class="photo-item">
-            <img src="../bilder/bildbearbeitung2.jpg" alt="Bildbearbeitung">
-            <p>Kreative Bearbeitung</p>
-        </div>
-    </div>
+    <section class="gallery" aria-labelledby="gallery-title">
+            <h2 id="gallery-title">Galerie zur Bildbearbeitung</h2>
+            <div class="gallery-panels">
+                <figure class="gallery-panel">
+                    <img src="bilder/web/bearbeitung-1.webp" alt="Kind mit heller Mütze vor goldbraunem Herbstlaub" decoding="async">
+                    <figcaption>Herbstporträt</figcaption>
+                </figure>
+                <figure class="gallery-panel">
+                    <img src="bilder/web/bearbeitung-2.webp" alt="Schwarz-weißer Hund liegt im Schnee vor einem Wald" decoding="async">
+                    <figcaption>Schneeporträt</figcaption>
+                </figure>
+                <figure class="gallery-panel">
+                    <img src="bilder/web/bearbeitung-3.webp" alt="Sonnenlicht über Berggipfeln und einer tiefen Wolkendecke" decoding="async">
+                    <figcaption>Wolkenmeer</figcaption>
+                </figure>
+            </div>
+        </section>
 
 </section>
 
